@@ -35,7 +35,7 @@ class ProfilePhotoPicker extends StatelessWidget {
                 ),
                 boxShadow: [
                   BoxShadow(
-                    color: AppColors.limePrimary.withOpacity(0.25),
+                    color: AppColors.limePrimary.withValues(alpha:  0.25),
                     blurRadius: 18,
                     spreadRadius: 2,
                   )

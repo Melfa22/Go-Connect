@@ -37,7 +37,7 @@ class InterestFilterChips extends StatelessWidget {
               ),
               decoration: BoxDecoration(
                 color: isSelected
-                    ? AppColors.limePrimary.withOpacity(0.15)
+                    ? AppColors.limePrimary.withValues(alpha:  0.15)
                     : AppColors.surfaceDark,
                 borderRadius: BorderRadius.circular(AppSizes.radiusLg),
                 border: Border.all(

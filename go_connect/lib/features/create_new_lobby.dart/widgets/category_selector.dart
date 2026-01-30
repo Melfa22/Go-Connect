@@ -61,20 +61,20 @@ class CategorySelector extends StatelessWidget {
                   ),
                   decoration: BoxDecoration(
                     color: isSelected
-                        ? AppColors.limePrimary.withOpacity(0.15)
+                        ? AppColors.limePrimary.withValues(alpha:  0.15)
                         : AppColors.surfaceDark,
                     borderRadius:
                         BorderRadius.circular(AppSizes.radiusLg),
                     border: Border.all(
                       color: isSelected
                           ? AppColors.limePrimary
-                          : Colors.white.withOpacity(0.08),
+                          : Colors.white.withValues(alpha:  0.08),
                       width: isSelected ? 1.4 : 1,
                     ),
                     boxShadow: isSelected
                         ? [
                             BoxShadow(
-                              color: AppColors.limePrimary.withOpacity(0.35),
+                              color: AppColors.limePrimary.withValues(alpha:  0.35),
                               blurRadius: 12,
                               spreadRadius: 1,
                             )

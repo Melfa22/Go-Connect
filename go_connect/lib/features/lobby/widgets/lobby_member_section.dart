@@ -141,9 +141,10 @@ class _MemberAvatar extends StatelessWidget {
       children: [
         Stack(
           children: [
-            CircleAvatar(
+            CircleAvatar(backgroundColor: const Color.fromARGB(255, 68, 66, 66),
               radius: 28,
-              backgroundImage: AssetImage(image),
+              backgroundImage: NetworkImage("https://i.pravatar.cc/150?img=11",
+),
             ),
             Positioned(
               bottom: 2,

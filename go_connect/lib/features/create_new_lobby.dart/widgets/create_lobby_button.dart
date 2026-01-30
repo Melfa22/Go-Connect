@@ -84,7 +84,7 @@ class CreateLobbyButton extends StatelessWidget {
             onPressed: () => _validateAndCreate(context),
             style: ElevatedButton.styleFrom(
               backgroundColor: const Color.fromARGB(195, 183, 255, 58),
-              foregroundColor: Colors.black,
+              foregroundColor: AppColors.backgroundDark,
               elevation: 0,
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(AppSizes.radiusMd),
@@ -104,3 +104,4 @@ class CreateLobbyButton extends StatelessWidget {
     );
   }
 }
+                                                    

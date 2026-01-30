@@ -158,15 +158,15 @@ class _HomeScreenState
           bottom: 70,
         ),
         child: FloatingActionButton(
-          child: Icon(
-            Icons.add_circle_outlined,
-          ),
           shape: CircleBorder(),
           onPressed: () {
             HomeRoutes.goToCreateLobby(
               context,
             );
           },
+          child: Icon(
+            Icons.add_circle_outlined,
+          ),
         ),
       ),
     );

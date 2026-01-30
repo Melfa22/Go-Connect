@@ -55,7 +55,7 @@ class _ChatMessageBubbleState extends State<ChatMessageBubble> {
               constraints: BoxConstraints(
                   maxWidth: MediaQuery.of(context).size.width * 0.75),
               decoration: BoxDecoration(
-                color: msg['isMe'] ? const Color.fromARGB(255, 148, 214, 109) : const Color.fromARGB(255, 25, 123, 156),
+                color: msg['isMe'] ? const Color.fromARGB(255, 84, 84, 84) : const Color.fromARGB(255, 255, 255, 255),
                 borderRadius: BorderRadius.only(
                   topLeft: const Radius.circular(12),
                   topRight: const Radius.circular(12),
@@ -94,16 +94,16 @@ class _ChatMessageBubbleState extends State<ChatMessageBubble> {
                         children: [
                           Text(
                             msg['text'],
-                            style: const TextStyle(
-                              color: Colors.black,
+                            style: TextStyle(
+                               color: msg['isMe'] ? Colors.white : Colors.black,
                               fontSize: 16,
                             ),
                           ),
                           const SizedBox(height: 2),
                           Text(
                             DateFormat('hh:mm a').format(msg['time']),
-                            style: const TextStyle(
-                              color: Colors.white70,
+                            style:  TextStyle(
+                               color: msg['isMe'] ? Colors.white : Colors.black,
                               fontSize: 10,
                             ),
                           ),

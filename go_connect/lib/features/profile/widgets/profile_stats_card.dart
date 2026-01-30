@@ -23,7 +23,7 @@ class ProfileStatsCard extends StatelessWidget {
         borderRadius: BorderRadius.circular(AppSizes.radiusLg),
         boxShadow: [
           BoxShadow(
-            color: AppColors.limePrimary.withOpacity(0.08),
+            color: AppColors.limePrimary.withValues(alpha:  0.08),
             blurRadius: 12,
           ),
         ],

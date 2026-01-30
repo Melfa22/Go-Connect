@@ -123,11 +123,11 @@ class _NetworkPainter extends CustomPainter {
 
     final linePaint = Paint()
       ..strokeWidth = 1
-      ..color = const Color(0xFF9EFF00).withOpacity(0.05 + pulse * 0.08);
+      ..color = const Color(0xFF9EFF00).withValues(alpha: .05 + pulse * 0.08);
 
     final dotPaint = Paint()
       ..style = PaintingStyle.fill
-      ..color = Colors.white.withOpacity(0.25);
+      ..color = Colors.white.withValues(alpha: .25);
 
     // Draw connections
     for (int i = 0; i < _points.length; i++) {

@@ -95,13 +95,13 @@ class _InfoTile extends StatelessWidget {
           borderRadius: BorderRadius.circular(AppSizes.radiusMd),
           boxShadow: [
             BoxShadow(
-              color: iconColor.withOpacity(0.18), // glow
+              color: iconColor.withValues(alpha: 0.18), // glow
               blurRadius: 14,
               spreadRadius: 1,
             ),
           ],
           border: Border.all(
-            color: Colors.white.withOpacity(0.06),
+            color: Colors.white.withValues(alpha:  0.06),
           ),
         ),
         child: Column(

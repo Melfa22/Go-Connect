@@ -88,13 +88,13 @@ class _PrivacyCard extends StatelessWidget {
           border: Border.all(
             color: isSelected
                 ? AppColors.limePrimary
-                : Colors.white.withOpacity(0.08),
+                : Colors.white.withValues(alpha:  0.08),
             width: isSelected ? 1.5 : 1,
           ),
           boxShadow: [
             if (isSelected)
               BoxShadow(
-                color: AppColors.limePrimary.withOpacity(0.25),
+                color: AppColors.limePrimary.withValues(alpha:  0.25),
                 blurRadius: 16,
               ),
           ],

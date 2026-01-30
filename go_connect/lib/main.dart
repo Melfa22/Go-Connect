@@ -1,11 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:go_connect/app/app_theme.dart';
-import 'package:go_connect/features/auth/view/login_screen.dart';
-import 'package:go_connect/features/auth/view/signup_screen.dart';
-
 import 'package:go_connect/features/auth/view/splash_screen.dart';
-import 'package:go_connect/features/home/view/home_screen.dart';
 import 'package:go_connect/features/main_navigation/view/main_navigation_bar.dart';
 
 void
@@ -42,18 +38,18 @@ class MyApp
             return MaterialApp(
               debugShowCheckedModeBanner: false,
               theme: AppTheme.darkTheme,
-             home:
+             //home:
              // SignupPage()
-             MainNavigationScreen(),
+             //MainNavigationScreen(),
              
 
-             // home: const SplashPage(),
-              // routes: {
-              //   '/home':
-              //       (
-              //         context,
-              //       ) => HomeScreen(), // <- define the route here
-              //},
+             home: const SplashPage(),
+              routes: {
+                '/home':
+                    (
+                      context,
+                    ) => MainNavigationScreen(), // <- define the route here
+              },
             );
           },
     );

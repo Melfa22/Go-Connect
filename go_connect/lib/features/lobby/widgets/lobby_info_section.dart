@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:go_connect/core/constants/app_colors.dart';
 import 'package:go_connect/core/constants/app_sizes.dart';
 import 'lobby_event_card.dart';
 

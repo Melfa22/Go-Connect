@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:go_connect/core/constants/app_colors.dart';
 import 'package:go_connect/core/constants/app_sizes.dart';
+import 'package:go_connect/features/lobby/widgets/lobby_more_menu.dart';
 
 class LobbyAppBar extends StatelessWidget {
   final String lobbyName;
@@ -48,13 +49,22 @@ class LobbyAppBar extends StatelessWidget {
                 _CategoryTag(category: category),
 
                 IconButton(
-                  onPressed: onMenuTap,
-                  icon: const Icon(
-                    Icons.more_vert_rounded,
-                    color: Colors.white,
-                    size: AppSizes.iconMd,
-                  ),
-                ),
+  onPressed: () {
+    final rootContext = context; // ✅ define it here
+    showModalBottomSheet(
+      context: context,
+      backgroundColor: Colors.transparent,
+      isScrollControlled: true,
+    builder: (_) => LobbyMoreSheet(rootContext: rootContext),
+    );
+  },
+  icon: const Icon(
+    Icons.more_vert_rounded,
+    color: Colors.white,
+    size: AppSizes.iconMd,
+  ),
+),
+
                 
               ],
             ),

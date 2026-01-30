@@ -143,20 +143,24 @@ class _SignupPageState
                       ) {
                         if (v ==
                                 null ||
-                            v.isEmpty)
+                            v.isEmpty) {
                           return "Enter age";
+                        }
                         final age = int.tryParse(
                           v,
                         );
                         if (age ==
-                            null)
+                            null) {
                           return "Only numbers allowed";
+                        }
                         if (age <
-                            18)
+                            18) {
                           return "Must be 18+";
+                        }
                         if (age >
-                            88)
+                            88) {
                           return "Age must be less than 88";
+                        }
                         return null;
                       },
                 ),
